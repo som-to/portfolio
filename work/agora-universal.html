@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agora Universal website, Chijioke Somtochukwu Franklyn</title>
+<meta name="theme-color" content="#0d2b2b">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The live website of a Lagos travel and education agency that handles admissions, visas, IELTS registration and tours.">
+<meta property="og:title" content="Agora Universal website, Chijioke Somtochukwu Franklyn">
+<meta property="og:description" content="The live website of a Lagos travel and education agency that handles admissions, visas, IELTS registration and tours.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+<header class="top">
+  <a class="name" href="../index.html">Chijioke Somtochukwu Franklyn</a>
+  <nav class="links" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="case-title">
+  <h1>Agora Universal website</h1>
+  <p>Paid client work: the live website of a Lagos travel and education agency. It helps people find the right visa route, understand it and book a consultation, and gives the agency one place to manage it all.</p>
+</div>
+<dl class="facts">
+  <div><dt>Role</dt><dd>Freelance Software Engineer, paid client work, built alone</dd></div>
+  <div><dt>Date</dt><dd>Nov 2026</dd></div>
+  <div><dt>Built with</dt><dd>React, React Router, Tailwind CSS, Vite, Supabase</dd></div>
+  <div><dt>Link</dt><dd><a href="https://theagorauniversal.com/">theagora<wbr>universal.com</a></dd></div>
+</dl>
+<figure class="lead"><img src="../img/agora-home.webp" width="1279" height="800" alt="Agora Universal home page with the heading Your Path to a New Country and buttons to find or browse routes"><figcaption>The home page offers two ways in: answer a few questions, or browse every route.</figcaption></figure>
+
+<section class="row">
+  <h2>Why it was needed</h2>
+  <div>
+    <p>Moving abroad starts with a lot of questions. Which visa fits me? What documents do I need? How long will it take? People want a realistic idea of the answers before they pay for a consultation.</p>
+    <p>The website gives them that first answer, then makes it easy to ask for more help.</p>
+  </div>
+</section>
+
+<section class="row">
+  <h2>How it helps visitors</h2>
+  <div>
+    <p>Each step leads to the next, so nobody has to work out where to go.</p>
+    <ol class="steps">
+      <li><strong>Find a route.</strong> Five plain questions lead to a shortlist of visa routes. People who already know what they want can go straight to the directory.</li>
+      <li><strong>Understand it.</strong> Every route has its own page with who can apply, the documents to prepare and how long it usually takes.</li>
+      <li><strong>Ask for help.</strong> A short form requests a consultation. Visitors can pick a route or choose "I'm not sure yet", and the page explains what happens after they send it.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="row">
+  <h2>How it helps the agency</h2>
+  <div>
+    <ul>
+      <li><strong>Every request in one place.</strong> Consultation requests are saved as they come in, and staff can mark each one as new, contacted, booked or closed.</li>
+      <li><strong>Better first conversations.</strong> A request can already say which route the person wants and what their situation is.</li>
+      <li><strong>News without a developer.</strong> Staff can write, save and publish blog posts themselves, pictures included.</li>
+      <li><strong>A mailing list they own.</strong> Newsletter sign-ups are confirmed by the reader, and the list can be downloaded as a spreadsheet file.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="row">
+  <h2>What I built</h2>
+  <div>
+    <ul>
+      <li><strong>Visa route recommendation system.</strong> It scores five answers and only suggests the kind of route the visitor asked for.</li>
+      <li><strong>Country and visa route directory.</strong> Six routes across four countries, with filters for country and route type.</li>
+      <li><strong>Consultation booking.</strong> A form with spam protection, a privacy note and clear messages if something goes wrong.</li>
+      <li><strong>Supabase database.</strong> It stores consultation requests, blog posts and newsletter sign-ups.</li>
+      <li><strong>Login-protected admin area.</strong> Staff sign in to manage requests, posts and subscribers, and can reset their own password.</li>
+      <li><strong>Blog and newsletter.</strong> Guides for travellers, with an email step to confirm each sign-up.</li>
+      <li><strong>SEO setup and sitemap.</strong> A title and description for each page, article details for Google, a sitemap and Google Search Console.</li>
+      <li><strong>Design for phones and computers.</strong> The same site adjusts to small and large screens.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="row">
+  <h2>How it looks</h2>
+  <div>
+    <figure><img src="../img/agora-finder.webp" width="1280" height="800" alt="Route finder question asking the main reason for the move, with Study selected" loading="lazy"><figcaption>One question from the route finder. Each answer has a plain explanation.</figcaption></figure>
+    <figure><img src="../img/agora-routes.webp" width="1264" height="790" alt="Browse routes page with filters for country and route type" loading="lazy"><figcaption>The route directory, with filters for country and route type.</figcaption></figure>
+    <figure><img src="../img/agora-booking.webp" width="1166" height="758" alt="Consultation page with three steps on the left and a request form on the right" loading="lazy"><figcaption>The consultation page says what happens next, beside a short form.</figcaption></figure>
+  </div>
+</section>
+
+<section class="row">
+  <h2>The hard part</h2>
+  <div>
+    <p>Asking five questions was easy. Getting them to lead to the right place was not. People clicked Study and were sent to a completely different route.</p>
+    <p>Every answer was giving points to routes, and the highest total won. So the first question, the one that asks what you actually came for, was just one vote among five. Choose Study, then say you have no offer yet, a bachelor's degree and over a year to spare, and the site would send you to a skilled migration visa for Australia.</p>
+    <p>The fix was to let the first answer decide the kind of route, and use the other four only to put those routes in order. There are 1,600 ways to answer the five questions. Before the fix, 761 of them ended on a route that didn't match the first answer. Now none do. If you only want to visit, which the site has no route for yet, it says so and points you to a consultation.</p>
+    <p>There was also the matter of Google, which didn't know the site existed. I set up Google Search Console, gave the pages their own titles and descriptions, and submitted a sitemap so Google could find them. Putting a site online and getting people to see it turned out to be two separate jobs.</p>
+  </div>
+</section>
+
+<section class="row">
+  <h2>From the agency</h2>
+  <div>
+    <figure class="quote">
+      <blockquote><p>Chijioke Somtochukwu Franklyn designed and built the Agora Universal website, bringing our admissions, visa and travel services together in one place. He was easy to work with: he listened to what we needed, explained things clearly and took feedback well. The site gives clients a clear, professional place to see what we offer before they contact us.</p></blockquote>
+      <figcaption>Augustine Odoemena, Content Creator &amp; Strategist, Agora Universal</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="row">
+  <h2>Too early to say</h2>
+  <div>
+    <p>The site launched in November 2026, so it is too early to report visitor or booking numbers.</p>
+  </div>
+</section>
+
+<p class="links more"><a href="schoolsync.html">Next: SchoolSync</a> <a href="mailto:somtochukwufranklynn@gmail.com">Email me about a role</a></p>
+</main>
+
+<footer class="foot small">
+  <span>Chijioke Somtochukwu Franklyn, Lagos, Nigeria</span>
+  <span class="links">
+    <a href="https://www.linkedin.com/in/chijioke-somtochukwu-646445213/">LinkedIn</a>
+    <a href="https://github.com/som-to">GitHub</a>
+  </span>
+</footer>
+
+</div>
+</body>
+</html>

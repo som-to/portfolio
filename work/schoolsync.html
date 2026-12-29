@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SchoolSync, Chijioke Somtochukwu Franklyn</title>
+<meta name="theme-color" content="#0d2b2b">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A school management system that keeps student records, attendance, grades, fees and announcements in one place.">
+<meta property="og:title" content="SchoolSync, Chijioke Somtochukwu Franklyn">
+<meta property="og:description" content="A school management system that keeps student records, attendance, grades, fees and announcements in one place.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+<header class="top">
+  <a class="name" href="../index.html">Chijioke Somtochukwu Franklyn</a>
+  <nav class="links" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="case-title">
+  <h1>SchoolSync</h1>
+  <p>A school management system that keeps student records, attendance, grades, fees and announcements in one place.</p>
+</div>
+<dl class="facts">
+  <div><dt>Role</dt><dd>Personal project</dd></div>
+  <div><dt>Date</dt><dd>Sep 2026</dd></div>
+  <div><dt>Built with</dt><dd>React, TypeScript, Tailwind CSS, Node.js, Express.js, PostgreSQL, Drizzle ORM</dd></div>
+  <div><dt>Code</dt><dd><a href="https://github.com/som-to/school-management-system">Dashboard</a><br><a href="https://github.com/som-to/school-management-api">API</a></dd></div>
+</dl>
+<figure class="lead"><img src="../img/schoolsync-dashboard.webp" width="1440" height="900" alt="SchoolSync dashboard with totals for students, teachers, classes and fees, and charts for attendance and fee collection"><figcaption>The admin dashboard. All names and figures in these screenshots are made-up sample data.</figcaption></figure>
+
+<section class="row">
+  <h2>The idea</h2>
+  <div>
+    <p>A school's records, attendance, grades and fees all describe the same students. Kept apart, they have to be updated and checked separately.</p>
+  </div>
+</section>
+
+<section class="row">
+  <h2>Under the hood</h2>
+  <div>
+    <ul>
+      <li><strong>API.</strong> 53 endpoints on a 14-table PostgreSQL database, with input validation and rate limiting.</li>
+      <li><strong>Sign-in that recovers.</strong> When a login token expires, the app gets a new one and repeats the request, so people are not signed out in the middle of a task. Five failed logins lock the account for 15 minutes.</li>
+      <li><strong>Records that stay consistent.</strong> Adding a student creates the login and the student record in one database transaction, so one can never exist without the other.</li>
+      <li><strong>Dashboard.</strong> Built from 23 reusable interface components, with menus for admins, teachers, students and parents.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="row">
+  <h2>Tracking fees</h2>
+  <div>
+    <figure><img src="../img/schoolsync-fees.webp" width="1440" height="900" alt="Fees page listing each student's amount, payment, balance and status" loading="lazy"><figcaption>The fees page shows what each student owes, what is paid and what is overdue.</figcaption></figure>
+  </div>
+</section>
+
+<section class="row">
+  <h2>What's missing</h2>
+  <div>
+    <p>SchoolSync has no public demo and no automated tests yet, and no school is using it. It is a personal project.</p>
+  </div>
+</section>
+
+<p class="links more"><a href="inventory-api.html">Next project: Inventory Management API</a> <a href="mailto:somtochukwufranklynn@gmail.com">Email me about a role</a></p>
+</main>
+
+<footer class="foot small">
+  <span>Chijioke Somtochukwu Franklyn, Lagos, Nigeria</span>
+  <span class="links">
+    <a href="https://www.linkedin.com/in/chijioke-somtochukwu-646445213/">LinkedIn</a>
+    <a href="https://github.com/som-to">GitHub</a>
+  </span>
+</footer>
+
+</div>
+</body>
+</html>
